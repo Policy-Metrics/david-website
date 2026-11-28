@@ -1,0 +1,318 @@
+---
+import { readFileSync } from "node:fs";
+
+const solution = JSON.parse(
+  readFileSync(
+    "src/data/lettergrams/latest.json",
+    "utf-8"
+  )
+);
+
+const dateLabel = new Date(
+  solution.date + "T12:00:00Z"
+).toLocaleDateString("en-GB", {
+  weekday: "long",
+  day: "numeric",
+  month: "long",
+  year: "numeric",
+  timeZone: "Europe/London"
+});
+
+const certified =
+  solution.certified_optimal === true &&
+  solution.certificate_complete === true &&
+  solution.independently_validated === true &&
+  solution.status === "proven_optimal" &&
+  solution.optimality_gap === 0 &&
+  solution.score === solution.upper_bound;
+
+const across = solution.words
+  .filter(w => w.orientation === "h")
+  .map(w => w.word.toUpperCase());
+
+const down = solution.words
+  .filter(w => w.orientation === "v")
+  .map(w => w.word.toUpperCase());
+---
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Lettergrams — Daily Solution</title>
+
+  <style is:global>
+    * { box-sizing: border-box; }
+
+    body {
+      font-family: system-ui, sans-serif;
+      background: #f7f7f5;
+      color: #252525;
+      margin: 0;
+      padding: 20px;
+    }
+
+    main {
+      max-width: 480px;
+      margin: 24px auto;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin: 0 0 6px;
+    }
+
+    .subtitle {
+      color: #666;
+      margin: 0 0 24px;
+    }
+
+    .panel {
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      padding: 20px;
+    }
+
+    .score {
+      font-size: 3.2rem;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .status {
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    .certified { color: #23734d; }
+
+    .board {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 5px;
+      margin: 20px 0;
+    }
+
+    .cell {
+      aspect-ratio: 1;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #e7e7e3;
+      border: 1px solid #00000015;
+      border-radius: 5px;
+    }
+
+    .occupied { background: #f3e4c6; }
+    .TW { background: #e9a5a5; }
+    .DW { background: #f1c5c5; }
+    .DL { background: #b8dce9; }
+    .TL { background: #82b6d4; }
+
+    .letter {
+      font-size: clamp(20px, 6vw, 34px);
+      font-weight: 650;
+    }
+
+    .points {
+      position: absolute;
+      top: 4px;
+      right: 6px;
+      font-size: 11px;
+    }
+
+    .bonus {
+      position: absolute;
+      bottom: 4px;
+      left: 5px;
+      font-size: 10px;
+      font-weight: 600;
+    }
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      padding: 16px 0;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .metric-label {
+      font-size: 0.75rem;
+      color: #666;
+    }
+
+    .metric-value {
+      font-size: 1.3rem;
+      font-weight: 600;
+    }
+
+    .words {
+      font-size: 0.9rem;
+      line-height: 1.7;
+    }
+
+    .note {
+      font-size: 0.8rem;
+      color: #666;
+      line-height: 1.5;
+    }
+
+    .warning {
+      background: #fff0d5;
+      border: 1px solid #e0c58c;
+      border-radius: 6px;
+      padding: 12px;
+      margin-bottom: 16px;
+    }
+
+    details {
+      margin-top: 16px;
+      font-size: 0.8rem;
+      color: #666;
+    }
+
+    pre {
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      font-size: 0.7rem;
+    }
+  </style>
+</head>
+
+<body>
+<main>
+  <h1>Lettergrams</h1>
+
+  <p class="subtitle">
+    {dateLabel} · Puzzle {solution.puzzle_number}
+  </p>
+
+  <div id="date-warning"
+       class="warning"
+       data-solution-date={solution.date}
+       hidden>
+    Today's solution has not yet been published.
+    The latest available solution is shown below.
+  </div>
+
+  <section class="panel">
+
+    <div class="metric-label">
+      {certified ? "Optimal score" : "Best score found"}
+    </div>
+
+    <div class="score">{solution.score}</div>
+
+    <div class:list={["status", { certified }]}>
+      {certified
+        ? "✓ Certified optimal"
+        : "Optimality not established"}
+    </div>
+
+    <div class="board" aria-label="Solution board">
+      {solution.board.map((row, r) =>
+        row.map((letter, c) => {
+          const bonus = solution.bonus_layout[r][c];
+
+          return (
+            <div class:list={[
+              "cell",
+              { occupied: Boolean(letter) },
+              bonus
+            ]}>
+              {letter && (
+                <>
+                  <span class="letter">
+                    {letter.toUpperCase()}
+                  </span>
+                  <span class="points">
+                    {solution.letter_values[
+                      letter.toLowerCase()
+                    ]}
+                  </span>
+                </>
+              )}
+              {bonus && (
+                <span class="bonus">{bonus}</span>
+              )}
+            </div>
+          );
+        })
+      )}
+    </div>
+
+    <div class="metrics">
+      <div>
+        <div class="metric-label">Upper bound</div>
+        <div class="metric-value">
+          {solution.upper_bound ?? "—"}
+        </div>
+      </div>
+      <div>
+        <div class="metric-label">Optimality gap</div>
+        <div class="metric-value">
+          {solution.optimality_gap ?? "—"}
+        </div>
+      </div>
+      <div>
+        <div class="metric-label">Search time</div>
+        <div class="metric-value">
+          {solution.search_seconds.toFixed(2)}s
+        </div>
+      </div>
+    </div>
+
+    <div class="words">
+      <p><strong>Across:</strong> {across.join(" · ")}</p>
+      <p><strong>Down:</strong> {down.join(" · ")}</p>
+    </div>
+
+    <p class="note">
+      {solution.independently_validated
+        ? "✓ Independently validated"
+        : "Independent validation not established"}
+    </p>
+
+    <p class="note">
+      Optimality is conditional on the supplied rack,
+      bonus layout, game rules and dictionary.
+    </p>
+
+    <details>
+      <summary>Technical provenance</summary>
+      <pre>{JSON.stringify(
+        solution.provenance, null, 2
+      )}</pre>
+    </details>
+
+  </section>
+</main>
+
+<script>
+  const warning = document.getElementById("date-warning");
+
+  if (warning) {
+    const parts = new Intl.DateTimeFormat("en-GB", {
+      timeZone: "Europe/London",
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit"
+    }).formatToParts(new Date());
+
+    const get = (type: string) =>
+      parts.find(part => part.type === type)?.value;
+
+    const today =
+      `${get("year")}-${get("month")}-${get("day")}`;
+
+    warning.hidden =
+      warning.dataset.solutionDate === today;
+  }
+</script>
+</body>
+</html>
