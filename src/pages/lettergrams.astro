@@ -1,12 +1,18 @@
 ---
 import { readFileSync } from "node:fs";
+import { createHash } from "node:crypto";
+
+const solutionBytes = readFileSync(
+  "src/data/lettergrams/latest.json"
+);
 
 const solution = JSON.parse(
-  readFileSync(
-    "src/data/lettergrams/latest.json",
-    "utf-8"
-  )
+  solutionBytes.toString("utf-8")
 );
+
+const solutionFingerprint = createHash("sha256")
+  .update(solutionBytes)
+  .digest("hex");
 
 const dateLabel = new Date(
   solution.date + "T12:00:00Z"
@@ -41,6 +47,8 @@ const down = solution.words
   <meta name="viewport"
         content="width=device-width, initial-scale=1" />
   <meta name="robots" content="noindex, nofollow" />
+  <meta name="lettergrams-solution-sha256"
+        content={solutionFingerprint} />
   <title>Lettergrams — Daily Solution</title>
 
   <style is:global>
