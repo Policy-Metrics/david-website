@@ -1,43 +1,88 @@
-# Astro Starter Kit: Minimal
+# Policy Metrics website
 
-```sh
-npm create astro@latest -- --template minimal
-```
+The source code for https://policymetrics.co.uk.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+The website is built with Astro and hosted on Cloudflare Workers.
+It is a static website with no server-side application or database.
 
-## 🚀 Project Structure
+## Requirements
 
-Inside of your Astro project, you'll see the following folders and files:
+- Node.js 22.12.0 or later
+- npm
+- Git
 
-```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
-```
+## Project structure
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+| Directory or file | Purpose |
+|---|---|
+| src/pages/ | Website pages and content |
+| src/layouts/ | Shared page layouts |
+| src/styles/ | Global styling |
+| src/data/ | Structured website data |
+| public/ | Static assets |
+| dist/ | Generated website |
+| package.json | Dependencies and commands |
+| package-lock.json | Locked dependency versions |
+| astro.config.mjs | Astro configuration |
+| wrangler.jsonc | Cloudflare deployment configuration |
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+## Local development
 
-Any static assets, like images, can be placed in the `public/` directory.
+Install the locked dependencies:
 
-## 🧞 Commands
+    npm ci
 
-All commands are run from the root of the project, from a terminal:
+Start the development server:
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+    npm run dev
 
-## 👀 Want to learn more?
+## Production build
 
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+Generate the static website:
+
+    npm run build
+
+Preview the generated website locally:
+
+    npm run preview
+
+## Deployment
+
+Cloudflare Builds is connected to the GitHub repository.
+Changes pushed to the main branch trigger a production build
+and deployment to Cloudflare Workers.
+
+The build command is:
+
+    npm run build
+
+The deployment command is:
+
+    npx wrangler deploy
+
+Verify successful deployment in Cloudflare and check the live
+website after publishing changes.
+
+## Development workflow
+
+1. Modify the source files.
+2. Build and test locally.
+3. Review changes using Git.
+4. Commit verified changes.
+5. Push to GitHub.
+6. Verify the Cloudflare deployment.
+7. Check the production website.
+
+## Security and maintenance
+
+Do not commit secrets, credentials or private operational
+documentation to this repository.
+
+Generated files and local tooling state are excluded from
+version control.
+
+## Technical documentation
+
+- Astro: https://docs.astro.build/
+- Cloudflare Workers: https://developers.cloudflare.com/workers/
+- Git: https://git-scm.com/doc
