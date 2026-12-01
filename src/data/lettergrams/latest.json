@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
-  "puzzle_number": 236,
-  "date": "2026-11-30",
+  "puzzle_number": 237,
+  "date": "2026-12-01",
   "rack": [
-    "E",
-    "W",
-    "R",
-    "T",
-    "S",
+    "F",
+    "N",
     "A",
-    "H",
-    "K",
+    "L",
+    "W",
+    "G",
+    "R",
+    "O",
     "C",
-    "I",
+    "U",
     "E",
-    "I"
+    "H"
   ],
   "bonus_layout": [
     [
-      "",
       "TW",
       "",
-      "TL",
-      ""
+      "",
+      "",
+      "TL"
     ],
     [
       "",
@@ -34,19 +34,19 @@
     [
       "",
       "",
-      "",
-      "",
-      ""
-    ],
-    [
-      "",
-      "",
-      "",
-      "",
-      ""
-    ],
-    [
       "DW",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
       "",
       "",
       "DL",
@@ -83,53 +83,121 @@
   },
   "board": [
     [
-      "c",
-      "h",
-      "i",
-      "k",
-      null
-    ],
-    [
-      "r",
-      "e",
-      null,
-      "a",
-      null
-    ],
-    [
-      "e",
       "w",
+      "e",
+      "l",
+      "c",
+      "h"
+    ],
+    [
+      "o",
+      "r",
+      null,
+      null,
+      "u"
+    ],
+    [
+      "f",
+      "a",
+      "g",
+      null,
+      "n"
+    ],
+    [
+      null,
+      null,
       null,
       null,
       null
     ],
     [
-      "s",
       null,
       null,
-      null,
-      null
-    ],
-    [
-      "t",
-      "i",
       null,
       null,
       null
     ]
   ],
-  "score": 137,
-  "upper_bound": 137,
+  "score": 123,
+  "upper_bound": 123,
   "optimality_gap": 0,
   "status": "proven_optimal",
   "certified_optimal": true,
   "certificate_complete": true,
   "certificate_schema_version": 1,
   "independently_validated": true,
-  "search_seconds": 6.91,
+  "search_seconds": 7.89,
   "words": [
     {
-      "word": "chik",
+      "word": "era",
+      "orientation": "v",
+      "cells": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "word": "fag",
+      "orientation": "h",
+      "cells": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "word": "hun",
+      "orientation": "v",
+      "cells": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ]
+    },
+    {
+      "word": "or",
+      "orientation": "h",
+      "cells": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "word": "welch",
       "orientation": "h",
       "cells": [
         [
@@ -147,11 +215,15 @@
         [
           0,
           3
+        ],
+        [
+          0,
+          4
         ]
       ]
     },
     {
-      "word": "crest",
+      "word": "wof",
       "orientation": "v",
       "cells": [
         [
@@ -165,101 +237,19 @@
         [
           2,
           0
-        ],
-        [
-          3,
-          0
-        ],
-        [
-          4,
-          0
-        ]
-      ]
-    },
-    {
-      "word": "ew",
-      "orientation": "h",
-      "cells": [
-        [
-          2,
-          0
-        ],
-        [
-          2,
-          1
-        ]
-      ]
-    },
-    {
-      "word": "hew",
-      "orientation": "v",
-      "cells": [
-        [
-          0,
-          1
-        ],
-        [
-          1,
-          1
-        ],
-        [
-          2,
-          1
-        ]
-      ]
-    },
-    {
-      "word": "ka",
-      "orientation": "v",
-      "cells": [
-        [
-          0,
-          3
-        ],
-        [
-          1,
-          3
-        ]
-      ]
-    },
-    {
-      "word": "re",
-      "orientation": "h",
-      "cells": [
-        [
-          1,
-          0
-        ],
-        [
-          1,
-          1
-        ]
-      ]
-    },
-    {
-      "word": "ti",
-      "orientation": "h",
-      "cells": [
-        [
-          4,
-          0
-        ],
-        [
-          4,
-          1
         ]
       ]
     }
   ],
   "provenance": {
     "fingerprint_schema_version": 1,
-    "puzzle_sha256": "b250b4ac2c46b9cf74a7584867f64f45cf8e05e062c61e0eb2bbce00690ddf17",
+    "puzzle_sha256": "5a2f5b2e79c3f1186b0eb8cf788484481f3219034a12f7ef9e000082a35eb7b0",
     "dictionary_sha256": "0cafc0bd3f2e0f875bd8e885cf34200fd8c4e6c1bc9e28607e8a1b68ad8f5249",
-    "problem_sha256": "a6dd32507d96530409d9be7e71e1ad05d19f03b1958dbcb557ecbbcd2cd88533",
+    "problem_sha256": "fc2336f8253edc4709ea0f560ca8278b7642a40a87068042bf4a4f5a350c2110",
     "vocabulary_sha256": "80da7f5d4b675eb1020d040c72e958d7f98854ce6a7bb906677e8c738d036b96",
-    "solver_commit": "f5c25dcbc3de01dfee0a63cfeec4fde7d839d777",
+    "solver_commit": "af9a785b065239674b5256b61523fd097dcd894d",
     "solver_dirty": false,
-    "solver_source_sha256": "48f0c1b546b98fca64f2f501e738aa246755a7fb7c1a6aead39490ac67322747",
+    "solver_source_sha256": "79fb83d6a7a977006619871f59ce9d673071d82d45960706f386876b51252a7c",
     "python_version": "3.13.2",
     "python_implementation": "CPython"
   }
