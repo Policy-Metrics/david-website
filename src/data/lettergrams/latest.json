@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "puzzle_number": 248,
-  "date": "2026-12-12",
+  "puzzle_number": 249,
+  "date": "2026-12-13",
   "rack": [
-    "O",
-    "H",
-    "N",
+    "S",
+    "C",
     "G",
-    "I",
-    "K",
     "A",
     "E",
+    "O",
+    "S",
     "U",
-    "P",
-    "Y",
-    "C"
+    "N",
+    "V",
+    "H",
+    "R"
   ],
   "bonus_layout": [
     [
@@ -26,10 +26,17 @@
     ],
     [
       "",
+      "",
+      "",
+      "",
+      "DW"
+    ],
+    [
+      "DL",
+      "",
       "TL",
       "",
-      "",
-      "TW"
+      ""
     ],
     [
       "",
@@ -39,14 +46,7 @@
       ""
     ],
     [
-      "DW",
-      "",
-      "",
-      "DL",
-      ""
-    ],
-    [
-      "",
+      "TW",
       "",
       "",
       "",
@@ -90,80 +90,74 @@
       null
     ],
     [
-      null,
+      "c",
+      "r",
+      "o",
+      "s",
+      "s"
+    ],
+    [
       "h",
       "e",
-      "c",
-      "k"
-    ],
-    [
-      "o",
-      "u",
-      null,
-      "a",
-      "y"
-    ],
-    [
-      "p",
-      "i",
       "n",
-      "g",
+      null,
       null
     ],
     [
+      "a",
       null,
       null,
       null,
+      null
+    ],
+    [
+      "v",
+      "u",
+      "g",
       null,
       null
     ]
   ],
-  "score": 145,
-  "upper_bound": 145,
+  "score": 101,
+  "upper_bound": 101,
   "optimality_gap": 0,
   "status": "proven_optimal",
   "certified_optimal": true,
   "certificate_complete": true,
   "certificate_schema_version": 1,
   "independently_validated": true,
-  "search_seconds": 11.83,
+  "search_seconds": 9.6,
   "words": [
     {
-      "word": "ay",
-      "orientation": "h",
-      "cells": [
-        [
-          2,
-          3
-        ],
-        [
-          2,
-          4
-        ]
-      ]
-    },
-    {
-      "word": "cag",
+      "word": "chav",
       "orientation": "v",
       "cells": [
         [
           1,
-          3
+          0
         ],
         [
           2,
-          3
+          0
         ],
         [
           3,
-          3
+          0
+        ],
+        [
+          4,
+          0
         ]
       ]
     },
     {
-      "word": "heck",
+      "word": "cross",
       "orientation": "h",
       "cells": [
+        [
+          1,
+          0
+        ],
         [
           1,
           1
@@ -183,53 +177,7 @@
       ]
     },
     {
-      "word": "hui",
-      "orientation": "v",
-      "cells": [
-        [
-          1,
-          1
-        ],
-        [
-          2,
-          1
-        ],
-        [
-          3,
-          1
-        ]
-      ]
-    },
-    {
-      "word": "ky",
-      "orientation": "v",
-      "cells": [
-        [
-          1,
-          4
-        ],
-        [
-          2,
-          4
-        ]
-      ]
-    },
-    {
-      "word": "op",
-      "orientation": "v",
-      "cells": [
-        [
-          2,
-          0
-        ],
-        [
-          3,
-          0
-        ]
-      ]
-    },
-    {
-      "word": "ou",
+      "word": "hen",
       "orientation": "h",
       "cells": [
         [
@@ -239,37 +187,65 @@
         [
           2,
           1
+        ],
+        [
+          2,
+          2
         ]
       ]
     },
     {
-      "word": "ping",
-      "orientation": "h",
+      "word": "on",
+      "orientation": "v",
       "cells": [
         [
-          3,
-          0
-        ],
-        [
-          3,
-          1
-        ],
-        [
-          3,
+          1,
           2
         ],
         [
-          3,
-          3
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "word": "re",
+      "orientation": "v",
+      "cells": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "word": "vug",
+      "orientation": "h",
+      "cells": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
         ]
       ]
     }
   ],
   "provenance": {
     "fingerprint_schema_version": 1,
-    "puzzle_sha256": "819df590a8b2eb85c9d9930a893de4d909c2762c953322ba427f6fb81e6726ac",
+    "puzzle_sha256": "34b52e2c00df07862a30e6acc327de1dda33e218fef4d3d15d2393cc624a1fc6",
     "dictionary_sha256": "0cafc0bd3f2e0f875bd8e885cf34200fd8c4e6c1bc9e28607e8a1b68ad8f5249",
-    "problem_sha256": "3a3f4584e14684e6b9e411efd784651182710e86dc6b884e63ba08d6e5d4028f",
+    "problem_sha256": "159d739d1da99dd33b8244bbde01dfd39a8485c0b6db9755e5a593634f7c9502",
     "vocabulary_sha256": "80da7f5d4b675eb1020d040c72e958d7f98854ce6a7bb906677e8c738d036b96",
     "solver_commit": "c90f31c77d653af1eac34f5c9bbe1b6895b16afe",
     "solver_dirty": false,
