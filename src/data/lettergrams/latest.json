@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "puzzle_number": 255,
-  "date": "2026-12-19",
+  "puzzle_number": 256,
+  "date": "2026-12-20",
   "rack": [
-    "H",
-    "B",
-    "A",
-    "S",
-    "G",
+    "E",
     "O",
-    "I",
+    "T",
+    "N",
+    "A",
+    "H",
+    "S",
     "Y",
-    "X",
-    "U",
     "R",
-    "E"
+    "E",
+    "U",
+    "L"
   ],
   "bonus_layout": [
     [
@@ -25,16 +25,23 @@
       ""
     ],
     [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "TL"
+    ],
+    [
       "DW",
       "",
-      "",
-      "",
-      ""
-    ],
-    [
-      "",
-      "",
-      "",
+      "DL",
       "",
       ""
     ],
@@ -42,13 +49,6 @@
       "",
       "",
       "",
-      "",
-      "DL"
-    ],
-    [
-      "",
-      "",
-      "TL",
       "",
       ""
     ]
@@ -83,103 +83,75 @@
   },
   "board": [
     [
-      "b",
-      "o",
+      "n",
+      "a",
       "h",
       null,
       null
     ],
     [
       "u",
+      "l",
+      "e",
+      null,
+      null
+    ],
+    [
+      "t",
+      "o",
+      "r",
+      null,
+      null
+    ],
+    [
+      "s",
       "e",
       "y",
       null,
       null
     ],
     [
-      "g",
-      null,
-      "r",
-      null,
-      null
-    ],
-    [
       null,
       null,
-      "a",
-      "s",
-      null
-    ],
-    [
       null,
       null,
-      "x",
-      "i",
       null
     ]
   ],
-  "score": 181,
-  "upper_bound": 181,
+  "score": 98,
+  "upper_bound": 98,
   "optimality_gap": 0,
   "status": "proven_optimal",
   "certified_optimal": true,
   "certificate_complete": true,
-  "certificate_schema_version": 1,
+  "certificate_schema_version": 3,
   "independently_validated": true,
-  "search_seconds": 6.46,
+  "search_seconds": 6.03,
   "words": [
     {
-      "word": "as",
-      "orientation": "h",
+      "word": "aloe",
+      "orientation": "v",
       "cells": [
-        [
-          3,
-          2
-        ],
-        [
-          3,
-          3
-        ]
-      ]
-    },
-    {
-      "word": "boh",
-      "orientation": "h",
-      "cells": [
-        [
-          0,
-          0
-        ],
         [
           0,
           1
         ],
         [
-          0,
-          2
-        ]
-      ]
-    },
-    {
-      "word": "bug",
-      "orientation": "v",
-      "cells": [
-        [
-          0,
-          0
-        ],
-        [
           1,
-          0
+          1
         ],
         [
           2,
-          0
+          1
+        ],
+        [
+          3,
+          1
         ]
       ]
     },
     {
-      "word": "hyrax",
+      "word": "hery",
       "orientation": "v",
       "cells": [
         [
@@ -197,43 +169,87 @@
         [
           3,
           2
-        ],
-        [
-          4,
-          2
         ]
       ]
     },
     {
-      "word": "oe",
-      "orientation": "v",
+      "word": "nah",
+      "orientation": "h",
       "cells": [
+        [
+          0,
+          0
+        ],
         [
           0,
           1
         ],
         [
-          1,
-          1
+          0,
+          2
         ]
       ]
     },
     {
-      "word": "si",
+      "word": "nuts",
       "orientation": "v",
       "cells": [
         [
-          3,
-          3
+          0,
+          0
         ],
         [
-          4,
-          3
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
         ]
       ]
     },
     {
-      "word": "uey",
+      "word": "sey",
+      "orientation": "h",
+      "cells": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "word": "tor",
+      "orientation": "h",
+      "cells": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "word": "ule",
       "orientation": "h",
       "cells": [
         [
@@ -247,33 +263,19 @@
         [
           1,
           2
-        ]
-      ]
-    },
-    {
-      "word": "xi",
-      "orientation": "h",
-      "cells": [
-        [
-          4,
-          2
-        ],
-        [
-          4,
-          3
         ]
       ]
     }
   ],
   "provenance": {
     "fingerprint_schema_version": 1,
-    "puzzle_sha256": "42e9f89ec77328fc3935a0d83f8a72eeede67365f51739577026f5d231d5da59",
+    "puzzle_sha256": "717c072c74e6f7912699e9824b6e41d4a4f1a03b2c2f3f43cfc66e57402d7726",
     "dictionary_sha256": "0cafc0bd3f2e0f875bd8e885cf34200fd8c4e6c1bc9e28607e8a1b68ad8f5249",
-    "problem_sha256": "c47de4c84ede6fc142023e5119dc72bdd45471996f721b200ceb7d72101d5ccd",
+    "problem_sha256": "0c172d5c681be4e505058fa42ffa43946d1a22db0b28f505769bf4b3e3bc9d2b",
     "vocabulary_sha256": "80da7f5d4b675eb1020d040c72e958d7f98854ce6a7bb906677e8c738d036b96",
-    "solver_commit": "bec5db68c016350a389305bbeba27955b7ed02fb",
+    "solver_commit": "fe627dd4fb59888489a5ec9137ebf8d2fa16c480",
     "solver_dirty": false,
-    "solver_source_sha256": "25f758c1e4c752918053d5cb61476600f3b851292f490305cda96e75d301904c",
+    "solver_source_sha256": "6e038f0c86a820ff30e25e5a6512e62dc0ac54b519b8a33598811cb17f1e8948",
     "python_version": "3.13.2",
     "python_implementation": "CPython"
   }
