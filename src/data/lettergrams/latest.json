@@ -1,32 +1,25 @@
 {
   "schema_version": 1,
-  "puzzle_number": 260,
-  "date": "2026-12-24",
+  "puzzle_number": 261,
+  "date": "2026-12-25",
   "rack": [
-    "G",
-    "A",
-    "A",
-    "E",
-    "T",
-    "D",
-    "I",
-    "S",
-    "L",
-    "M",
     "O",
-    "H"
+    "N",
+    "I",
+    "X",
+    "T",
+    "H",
+    "E",
+    "M",
+    "R",
+    "A",
+    "S",
+    "E"
   ],
   "bonus_layout": [
     [
       "",
       "",
-      "DL",
-      "",
-      ""
-    ],
-    [
-      "TL",
-      "",
       "",
       "",
       ""
@@ -39,16 +32,23 @@
       ""
     ],
     [
-      "",
-      "",
       "",
       "DW",
-      ""
+      "",
+      "",
+      "DL"
     ],
     [
       "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
       "TW",
       "",
+      "TL",
       "",
       ""
     ]
@@ -90,116 +90,48 @@
       null
     ],
     [
-      "h",
-      "i",
       null,
       null,
-      null
+      null,
+      "n",
+      "e"
     ],
     [
+      null,
       "a",
-      "d",
-      null,
-      null,
-      null
-    ],
-    [
       "t",
-      "e",
-      "l",
-      "a",
-      null
+      "o",
+      "m"
     ],
     [
       "s",
-      "m",
-      "o",
-      "g",
+      "r",
+      "i",
+      null,
+      null
+    ],
+    [
+      "h",
+      "e",
+      "x",
+      null,
       null
     ]
   ],
-  "score": 89,
-  "upper_bound": 89,
+  "score": 166,
+  "upper_bound": 166,
   "optimality_gap": 0,
   "status": "proven_optimal",
   "certified_optimal": true,
   "certificate_complete": true,
   "certificate_schema_version": 3,
   "independently_validated": true,
-  "search_seconds": 6.04,
+  "search_seconds": 6.71,
   "words": [
     {
-      "word": "ad",
-      "orientation": "h",
-      "cells": [
-        [
-          2,
-          0
-        ],
-        [
-          2,
-          1
-        ]
-      ]
-    },
-    {
-      "word": "ag",
+      "word": "are",
       "orientation": "v",
       "cells": [
-        [
-          3,
-          3
-        ],
-        [
-          4,
-          3
-        ]
-      ]
-    },
-    {
-      "word": "hats",
-      "orientation": "v",
-      "cells": [
-        [
-          1,
-          0
-        ],
-        [
-          2,
-          0
-        ],
-        [
-          3,
-          0
-        ],
-        [
-          4,
-          0
-        ]
-      ]
-    },
-    {
-      "word": "hi",
-      "orientation": "h",
-      "cells": [
-        [
-          1,
-          0
-        ],
-        [
-          1,
-          1
-        ]
-      ]
-    },
-    {
-      "word": "idem",
-      "orientation": "v",
-      "cells": [
-        [
-          1,
-          1
-        ],
         [
           2,
           1
@@ -215,43 +147,103 @@
       ]
     },
     {
-      "word": "lo",
+      "word": "atom",
+      "orientation": "h",
+      "cells": [
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ]
+    },
+    {
+      "word": "em",
+      "orientation": "v",
+      "cells": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ]
+    },
+    {
+      "word": "hex",
+      "orientation": "h",
+      "cells": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ]
+    },
+    {
+      "word": "ne",
+      "orientation": "h",
+      "cells": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ]
+    },
+    {
+      "word": "no",
+      "orientation": "v",
+      "cells": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "word": "sh",
       "orientation": "v",
       "cells": [
         [
           3,
-          2
-        ],
-        [
-          4,
-          2
-        ]
-      ]
-    },
-    {
-      "word": "smog",
-      "orientation": "h",
-      "cells": [
-        [
-          4,
           0
         ],
         [
           4,
-          1
-        ],
-        [
-          4,
-          2
-        ],
-        [
-          4,
-          3
+          0
         ]
       ]
     },
     {
-      "word": "tela",
+      "word": "sri",
       "orientation": "h",
       "cells": [
         [
@@ -265,19 +257,33 @@
         [
           3,
           2
+        ]
+      ]
+    },
+    {
+      "word": "tix",
+      "orientation": "v",
+      "cells": [
+        [
+          2,
+          2
         ],
         [
           3,
-          3
+          2
+        ],
+        [
+          4,
+          2
         ]
       ]
     }
   ],
   "provenance": {
     "fingerprint_schema_version": 1,
-    "puzzle_sha256": "f47df7640136231d4188947383b5619e8a390140c522c763a71de07f7d68f681",
+    "puzzle_sha256": "e393293fcbc65db0e111c9f2616458c3c6391cd5ab44a435a3107f2e7f4ce16c",
     "dictionary_sha256": "0cafc0bd3f2e0f875bd8e885cf34200fd8c4e6c1bc9e28607e8a1b68ad8f5249",
-    "problem_sha256": "2135c28d3fff5d165afacdb4a65aae4f44ea65a0c586d80f877a8dfe4d369470",
+    "problem_sha256": "9cd0b105837e904a60ea9046cb5b11295a4197ed4c8b7649f1fe7cc4104cdddf",
     "vocabulary_sha256": "80da7f5d4b675eb1020d040c72e958d7f98854ce6a7bb906677e8c738d036b96",
     "solver_commit": "fe627dd4fb59888489a5ec9137ebf8d2fa16c480",
     "solver_dirty": false,
