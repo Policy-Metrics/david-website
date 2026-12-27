@@ -1,56 +1,56 @@
 {
   "schema_version": 1,
-  "puzzle_number": 262,
-  "date": "2026-12-26",
+  "puzzle_number": 263,
+  "date": "2026-12-27",
   "rack": [
-    "U",
-    "T",
+    "L",
     "D",
-    "S",
+    "E",
+    "L",
+    "W",
+    "E",
+    "O",
     "A",
-    "Y",
-    "B",
+    "N",
     "H",
-    "R",
-    "U",
-    "J",
-    "O"
+    "S",
+    "E"
   ],
   "bonus_layout": [
+    [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "TL",
+      "",
+      "",
+      "TW",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
     [
       "",
       "DW",
       "",
       "",
-      ""
-    ],
-    [
-      "",
-      "",
-      "",
-      "",
-      ""
-    ],
-    [
-      "",
-      "",
-      "",
-      "",
-      "TL"
-    ],
-    [
-      "",
-      "",
-      "DL",
-      "",
-      ""
-    ],
-    [
-      "TW",
-      "",
-      "",
-      "",
-      ""
+      "DL"
     ]
   ],
   "letter_values": {
@@ -90,46 +90,64 @@
       null
     ],
     [
-      "d",
+      null,
       null,
       null,
       null,
       null
     ],
     [
-      "u",
-      null,
-      "t",
-      "a",
-      "j"
-    ],
-    [
-      "b",
-      "u",
-      "r",
-      null,
-      "o"
-    ],
-    [
-      "s",
       "h",
-      "y",
-      null,
+      "o",
+      "l",
+      "d",
       null
+    ],
+    [
+      "e",
+      "e",
+      null,
+      "n",
+      "e"
+    ],
+    [
+      null,
+      "s",
+      "l",
+      "a",
+      "w"
     ]
   ],
-  "score": 117,
-  "upper_bound": 117,
+  "score": 114,
+  "upper_bound": 114,
   "optimality_gap": 0,
   "status": "proven_optimal",
   "certified_optimal": true,
   "certificate_complete": true,
   "certificate_schema_version": 3,
   "independently_validated": true,
-  "search_seconds": 7.91,
+  "search_seconds": 6.04,
   "words": [
     {
-      "word": "bur",
+      "word": "dna",
+      "orientation": "v",
+      "cells": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          3
+        ]
+      ]
+    },
+    {
+      "word": "ee",
       "orientation": "h",
       "cells": [
         [
@@ -139,71 +157,49 @@
         [
           3,
           1
-        ],
-        [
-          3,
-          2
         ]
       ]
     },
     {
-      "word": "dubs",
+      "word": "ew",
       "orientation": "v",
       "cells": [
         [
-          1,
-          0
-        ],
-        [
-          2,
-          0
-        ],
-        [
           3,
-          0
+          4
         ],
         [
           4,
+          4
+        ]
+      ]
+    },
+    {
+      "word": "he",
+      "orientation": "v",
+      "cells": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
           0
         ]
       ]
     },
     {
-      "word": "jo",
-      "orientation": "v",
-      "cells": [
-        [
-          2,
-          4
-        ],
-        [
-          3,
-          4
-        ]
-      ]
-    },
-    {
-      "word": "shy",
+      "word": "hold",
       "orientation": "h",
       "cells": [
         [
-          4,
+          2,
           0
         ],
         [
-          4,
+          2,
           1
         ],
-        [
-          4,
-          2
-        ]
-      ]
-    },
-    {
-      "word": "taj",
-      "orientation": "h",
-      "cells": [
         [
           2,
           2
@@ -211,51 +207,69 @@
         [
           2,
           3
+        ]
+      ]
+    },
+    {
+      "word": "ne",
+      "orientation": "h",
+      "cells": [
+        [
+          3,
+          3
         ],
         [
-          2,
+          3,
           4
         ]
       ]
     },
     {
-      "word": "try",
+      "word": "oes",
       "orientation": "v",
       "cells": [
         [
           2,
-          2
+          1
         ],
         [
           3,
-          2
+          1
         ],
         [
           4,
-          2
+          1
         ]
       ]
     },
     {
-      "word": "uh",
-      "orientation": "v",
+      "word": "slaw",
+      "orientation": "h",
       "cells": [
         [
-          3,
+          4,
           1
         ],
         [
           4,
-          1
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
         ]
       ]
     }
   ],
   "provenance": {
     "fingerprint_schema_version": 1,
-    "puzzle_sha256": "07eeddf2350954f56e6eaa7be90a3301abc49bf357345fef0c38dc071cde43e5",
+    "puzzle_sha256": "e2490d9b3ae0e095c4c8aeeaeb7a76fb580d5a12ad6b129464a50d3eaa04380e",
     "dictionary_sha256": "0cafc0bd3f2e0f875bd8e885cf34200fd8c4e6c1bc9e28607e8a1b68ad8f5249",
-    "problem_sha256": "7de80212219f20288671ba66a8ac06c61215eccadc865b1d12c61aa4d040d3b5",
+    "problem_sha256": "9a8960cc46f5442ab50a78dfaf593e0aa05c8ac3c770c516858f3711f195d232",
     "vocabulary_sha256": "80da7f5d4b675eb1020d040c72e958d7f98854ce6a7bb906677e8c738d036b96",
     "solver_commit": "d4d96879abc05b867969ae6dcba6ef710ccefe19",
     "solver_dirty": false,
