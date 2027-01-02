@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "puzzle_number": 268,
-  "date": "2027-01-01",
+  "puzzle_number": 269,
+  "date": "2027-01-02",
   "rack": [
-    "O",
+    "L",
     "B",
-    "P",
-    "U",
+    "W",
     "R",
+    "D",
     "E",
     "H",
-    "D",
-    "L",
-    "T",
     "U",
-    "S"
+    "N",
+    "O",
+    "L",
+    "I"
   ],
   "bonus_layout": [
     [
@@ -22,31 +22,31 @@
       "",
       "",
       "",
-      ""
+      "DL"
     ],
     [
-      "",
-      "",
-      "TL",
-      "",
-      "TW"
-    ],
-    [
-      "",
+      "TW",
       "",
       "",
       "",
       ""
     ],
     [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
       "",
       "DW",
-      "",
-      "DL",
       ""
     ],
     [
-      "",
+      "TL",
       "",
       "",
       "",
@@ -90,114 +90,128 @@
       null
     ],
     [
-      null,
-      null,
-      "h",
-      "u",
-      "p"
-    ],
-    [
-      "l",
-      "o",
-      "u",
-      "r",
-      "s"
-    ],
-    [
-      null,
       "d",
-      "e",
+      "r",
+      "i",
       "b",
-      "t"
+      null
     ],
     [
+      "h",
+      null,
+      "n",
+      "u",
+      null
+    ],
+    [
+      "o",
       null,
       null,
+      "l",
+      null
+    ],
+    [
+      "w",
+      "e",
       null,
-      null,
+      "l",
       null
     ]
   ],
-  "score": 116,
-  "upper_bound": 116,
+  "score": 107,
+  "upper_bound": 107,
   "optimality_gap": 0,
   "status": "proven_optimal",
   "certified_optimal": true,
   "certificate_complete": true,
   "certificate_schema_version": 3,
   "independently_validated": true,
-  "search_seconds": 6.26,
+  "search_seconds": 8.08,
   "words": [
     {
-      "word": "debt",
-      "orientation": "h",
-      "cells": [
-        [
-          3,
-          1
-        ],
-        [
-          3,
-          2
-        ],
-        [
-          3,
-          3
-        ],
-        [
-          3,
-          4
-        ]
-      ]
-    },
-    {
-      "word": "hue",
+      "word": "bull",
       "orientation": "v",
       "cells": [
         [
           1,
-          2
-        ],
-        [
-          2,
-          2
-        ],
-        [
-          3,
-          2
-        ]
-      ]
-    },
-    {
-      "word": "hup",
-      "orientation": "h",
-      "cells": [
-        [
-          1,
-          2
-        ],
-        [
-          1,
           3
         ],
         [
-          1,
-          4
+          2,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          3
         ]
       ]
     },
     {
-      "word": "lours",
-      "orientation": "h",
+      "word": "dhow",
+      "orientation": "v",
       "cells": [
+        [
+          1,
+          0
+        ],
         [
           2,
           0
         ],
         [
-          2,
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "word": "drib",
+      "orientation": "h",
+      "cells": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
           1
         ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "word": "in",
+      "orientation": "v",
+      "cells": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "word": "nu",
+      "orientation": "h",
+      "cells": [
         [
           2,
           2
@@ -205,69 +219,29 @@
         [
           2,
           3
-        ],
-        [
-          2,
-          4
         ]
       ]
     },
     {
-      "word": "od",
-      "orientation": "v",
+      "word": "we",
+      "orientation": "h",
       "cells": [
         [
-          2,
+          4,
+          0
+        ],
+        [
+          4,
           1
-        ],
-        [
-          3,
-          1
-        ]
-      ]
-    },
-    {
-      "word": "pst",
-      "orientation": "v",
-      "cells": [
-        [
-          1,
-          4
-        ],
-        [
-          2,
-          4
-        ],
-        [
-          3,
-          4
-        ]
-      ]
-    },
-    {
-      "word": "urb",
-      "orientation": "v",
-      "cells": [
-        [
-          1,
-          3
-        ],
-        [
-          2,
-          3
-        ],
-        [
-          3,
-          3
         ]
       ]
     }
   ],
   "provenance": {
     "fingerprint_schema_version": 1,
-    "puzzle_sha256": "e6d1dbd9242ca597631e8f8b0fcab569173e085c356768b90786059f623a159d",
+    "puzzle_sha256": "cbf15259ac9ccba907bbbf27110791f66e21e8bfd02d4c5d4ce25f674a1af288",
     "dictionary_sha256": "0cafc0bd3f2e0f875bd8e885cf34200fd8c4e6c1bc9e28607e8a1b68ad8f5249",
-    "problem_sha256": "d1fe5b525415b013c5e0db9f0ffb6eec8df7e3ea2b5818c3f8da0791215ebe8c",
+    "problem_sha256": "f790a4106396c35e79f569cfd5bf01eb272f5a8c3f99d7b11d33f1deac97180d",
     "vocabulary_sha256": "80da7f5d4b675eb1020d040c72e958d7f98854ce6a7bb906677e8c738d036b96",
     "solver_commit": "d4d96879abc05b867969ae6dcba6ef710ccefe19",
     "solver_dirty": false,
